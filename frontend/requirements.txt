@@ -1,0 +1,7 @@
+# ==============================================================================
+# Frontend Dependencies (Streamlit UI + HTTP Client)
+# ==============================================================================
+streamlit>=1.40.0          # Builds the interactive web UI in pure Python
+requests>=2.32.0           # Sends HTTP JSON / file requests to the FastAPI backend
+python-dotenv>=1.0.0       # Loads BACKEND_URL from .env
+pillow>=10.0.0             # Opens and displays images in Streamlit

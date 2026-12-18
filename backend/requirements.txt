@@ -1,0 +1,18 @@
+# ==============================================================================
+# Backend Dependencies (FastAPI + Gemini + Claude + Speech Helpers)
+# ==============================================================================
+fastapi>=0.115.0           # Web framework for building the REST API backend
+uvicorn>=0.30.0            # ASGI server that runs FastAPI
+python-multipart>=0.0.9    # Required by FastAPI to receive image & audio uploads
+
+google-genai>=1.0.0        # Official Google GenAI SDK (Gemini models)
+anthropic>=0.40.0          # Official Anthropic SDK (Claude models)
+python-dotenv>=1.0.0       # Loads API keys and model names from .env
+pillow>=10.0.0             # Opens and handles images (PIL)
+
+# Speech helpers used when Provider = Claude
+gTTS>=2.5.0                # Simple Text-to-Speech (MP3) helper
+SpeechRecognition>=3.10.0  # Simple Speech-to-Text helper for WAV audio
+
+# Authentication (JWT tokens; password hashing uses Python's built-in PBKDF2)
+PyJWT>=2.9.0               # Signs and verifies JWT access tokens

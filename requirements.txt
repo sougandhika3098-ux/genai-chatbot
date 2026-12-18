@@ -1,0 +1,7 @@
+# ==============================================================================
+# Convenience Requirements File (Single venv installation)
+# ==============================================================================
+# Run: pip install -r requirements.txt
+# This installs both backend and frontend dependencies in one command.
+-r backend/requirements.txt
+-r frontend/requirements.txt
